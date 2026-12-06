@@ -15,7 +15,7 @@
   <meta property="og:image" content="https://danh-thiep-brian-vo.vercel.app/assets/brian-vo.jpg" />
 
   <!-- Preload Card Visit Background -->
-  <link rel="preload" as="image" href="assets/card-bg-ohana.jpg?v=2" />
+  <link rel="preload" as="image" href="assets/card-bg-ohana.jpg?v=3" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -146,11 +146,11 @@
   <header class="relative z-20 max-w-5xl mx-auto px-4 pt-5 pb-3 flex items-center justify-between gap-3">
     <a href="#top" class="inline-flex items-center gap-3 group focus-ring rounded-2xl pr-2">
       <div class="bg-white rounded-xl p-1.5 shadow-sm border border-slate-200/80 flex items-center justify-center">
-        <img src="assets/logo-astronixa-ohana.jpg" alt="Logo Astronixa Ohana" class="h-9 w-auto object-contain rounded-lg" />
+        <img src="assets/logo-astronixa.jpg" alt="Logo Astronixa" class="h-9 w-auto object-contain rounded-lg" />
       </div>
       <div class="leading-tight">
         <span class="block text-[11px] uppercase tracking-[0.18em] text-purple-700 font-bold">Astronixa LLC</span>
-        <span class="block text-sm font-display font-bold text-slate-900 group-hover:text-purple-700 transition-colors">Ohana Digital Card</span>
+        <span class="block text-sm font-display font-bold text-slate-900 group-hover:text-purple-700 transition-colors" data-i18n="header_slogan">One Universe • One Family</span>
       </div>
     </a>
 
@@ -185,9 +185,9 @@
               <span data-i18n="verified_badge">Lãnh đạo chính thức</span>
             </div>
             <!-- Logo emblem mini on banner -->
-            <div class="absolute top-3.5 left-3.5 bg-white rounded-xl px-2.5 py-1 shadow-sm border border-slate-200/80 flex items-center gap-1.5">
-              <img src="assets/logo-astronixa-ohana.jpg" alt="Astronixa Ohana" class="h-5 w-auto object-contain" />
-              <span class="text-[11px] font-extrabold tracking-tight text-slate-900">ASTRONIXA</span>
+            <div class="absolute top-3.5 left-3.5 bg-white rounded-xl px-2.5 py-1 shadow-sm border border-slate-200/80 flex items-center gap-2">
+              <img src="assets/logo-astronixa.jpg" alt="Astronixa" class="h-6 w-auto object-contain" />
+              <span class="text-[10px] font-bold tracking-wide text-purple-700 border-l border-slate-200 pl-2">One Universe • One Family</span>
             </div>
           </div>
 
@@ -224,22 +224,43 @@
                 <i data-lucide="building-2" class="w-3.5 h-3.5 text-purple-600 shrink-0"></i>
                 <span data-i18n="company_line">Astronixa LLC (Hoa Kỳ) • Hệ sinh thái số Ohana</span>
               </p>
+              <p class="mt-1 text-xs font-bold text-purple-700 flex items-center gap-1.5">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-cyan-600 shrink-0"></i>
+                <span data-i18n="slogan_full">Một Vũ Trụ, Một Gia Đình • One Universe, One Family</span>
+              </p>
             </div>
 
-            <!-- Direct Phone / Zalo Highlight Box -->
-            <div class="mt-5 p-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-3">
-              <div class="flex items-center gap-3 min-w-0">
-                <div class="w-10 h-10 rounded-xl bg-white border border-purple-200 shadow-sm flex items-center justify-center shrink-0">
-                  <i data-lucide="phone-call" class="w-5 h-5 text-purple-600"></i>
+            <!-- Direct Phone / Zalo & Email Highlight Box -->
+            <div class="mt-5 space-y-2.5">
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-purple-200 shadow-sm flex items-center justify-center shrink-0">
+                    <i data-lucide="phone-call" class="w-5 h-5 text-purple-600"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-semibold" data-i18n="hotline_label">Hotline / Zalo trực tiếp</span>
+                    <a href="tel:0931332671" class="text-base font-display font-bold text-slate-900 hover:text-purple-700 transition-colors">0931 332 671</a>
+                  </div>
                 </div>
-                <div class="min-w-0">
-                  <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-semibold" data-i18n="hotline_label">Hotline / Zalo trực tiếp</span>
-                  <a href="tel:0931332671" class="text-base font-display font-bold text-slate-900 hover:text-purple-700 transition-colors">0931 332 671</a>
-                </div>
+                <button type="button" onclick="copyText('0931332671', this)" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700 shadow-sm transition-colors shrink-0 focus-ring" data-i18n="btn_copy">
+                  Sao chép
+                </button>
               </div>
-              <button type="button" onclick="copyText('0931332671', this)" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700 shadow-sm transition-colors shrink-0 focus-ring" data-i18n="btn_copy">
-                Sao chép
-              </button>
+
+              <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200/90 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-9 h-9 rounded-xl bg-white border border-cyan-200 shadow-sm flex items-center justify-center shrink-0">
+                    <i data-lucide="mail" class="w-4 h-4 text-cyan-700"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Email</span>
+                    <a href="mailto:astronixaglobal@gmail.com" class="text-xs sm:text-sm font-semibold text-slate-800 hover:text-purple-700 transition-colors truncate block">astronixaglobal@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" onclick="copyText('astronixaglobal@gmail.com', this)" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700 shadow-sm transition-colors shrink-0 focus-ring" data-i18n="btn_copy">
+                  Sao chép
+                </button>
+              </div>
             </div>
 
             <!-- Primary 1-Tap Action Buttons -->
@@ -342,20 +363,7 @@
           <!-- Official Websites & Press Links -->
           <div class="pt-1 space-y-2.5">
             <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="websites_heading">Trang web &amp; Thông tin chính thống</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              <a href="https://apps.astronixa.com/" target="_blank" rel="noopener noreferrer" class="group p-3.5 rounded-2xl bg-gradient-to-r from-purple-50 to-cyan-50 hover:from-purple-100/80 hover:to-cyan-100/80 border border-purple-200/80 flex items-center justify-between gap-3 transition-all focus-ring">
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="w-9 h-9 rounded-xl bg-white border border-purple-200 shadow-sm flex items-center justify-center shrink-0">
-                    <i data-lucide="rocket" class="w-4 h-4 text-purple-600"></i>
-                  </div>
-                  <div class="min-w-0">
-                    <span class="block text-sm font-bold text-slate-900 truncate">Ohana Super App</span>
-                    <span class="block text-xs text-purple-700 font-medium truncate">apps.astronixa.com</span>
-                  </div>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-purple-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0"></i>
-              </a>
-
+            <div class="grid grid-cols-1 gap-2.5">
               <a href="https://astronixa.com" target="_blank" rel="noopener noreferrer" class="group p-3.5 rounded-2xl bg-slate-50 hover:bg-slate-100 border border-slate-200 flex items-center justify-between gap-3 transition-all focus-ring">
                 <div class="flex items-center gap-3 min-w-0">
                   <div class="w-9 h-9 rounded-xl bg-white border border-slate-200 shadow-sm flex items-center justify-center shrink-0">
@@ -363,10 +371,23 @@
                   </div>
                   <div class="min-w-0">
                     <span class="block text-sm font-bold text-slate-900 truncate">Website Astronixa</span>
-                    <span class="block text-xs text-slate-500 font-medium truncate">astronixa.com</span>
+                    <span class="block text-xs text-slate-500 font-medium truncate">www.astronixa.com</span>
                   </div>
                 </div>
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-slate-900 transition-colors shrink-0"></i>
+              </a>
+
+              <a href="https://apps.astronixa.com/" target="_blank" rel="noopener noreferrer" class="group p-3.5 rounded-2xl bg-gradient-to-r from-purple-50 to-cyan-50 hover:from-purple-100/80 hover:to-cyan-100/80 border border-purple-200/80 flex items-center justify-between gap-3 transition-all focus-ring">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-9 h-9 rounded-xl bg-white border border-purple-200 shadow-sm flex items-center justify-center shrink-0">
+                    <i data-lucide="monitor" class="w-4 h-4 text-purple-600"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <span class="block text-sm font-bold text-slate-900 truncate">Ohana Web App</span>
+                    <span class="block text-xs text-purple-700 font-medium truncate">apps.astronixa.com</span>
+                  </div>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-purple-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0"></i>
               </a>
             </div>
 
@@ -380,7 +401,7 @@
           </div>
 
           <!-- Download Ohana App (Android & App Store) -->
-          <div class="pt-3 border-t border-slate-100 space-y-2.5">
+          <div id="tai-app" class="pt-3 border-t border-slate-100 space-y-2.5 rounded-2xl transition-all">
             <div class="flex items-center justify-between gap-2">
               <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="download_heading">Tải App Ohana tại đây</h3>
               <span class="text-[11px] font-semibold text-purple-700 bg-purple-50 border border-purple-200/80 px-2.5 py-0.5 rounded-full">Ohana - Astro</span>
@@ -680,24 +701,23 @@
   <!-- QR Code Card Visit Modal -->
   <div id="qr-modal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
     <div class="my-auto w-full max-w-[368px] space-y-3 relative">
-      <!-- Vertical Card Visit Container (Symmetric Top & Bottom Gradient Waves + Centered Avatar) -->
-      <div id="card-visit-frame" class="rounded-[28px] shadow-2xl border border-purple-200/80 overflow-hidden relative bg-cover bg-center" style="background-image: url('assets/card-bg-ohana.jpg?v=2');">
-        <!-- Soft Luminous Veil for Crisp Contrast -->
-        <div class="absolute inset-0 bg-gradient-to-b from-purple-950/5 via-white/15 to-purple-950/5 pointer-events-none" aria-hidden="true"></div>
+      <!-- Vertical Card Visit Container (Symmetric Waves + Clear Cosmic Sky + Dual QR + Slogan) -->
+      <div id="card-visit-frame" class="rounded-[28px] shadow-2xl border border-purple-200/80 overflow-hidden relative bg-cover bg-center" style="background-image: url('assets/card-bg-ohana.jpg?v=3');">
+        <!-- Minimal Subtle Edge Vignette so Stars & Planets Stay Clear -->
+        <div class="absolute inset-0 bg-gradient-to-b from-purple-950/0 via-transparent to-purple-950/10 pointer-events-none" aria-hidden="true"></div>
 
-        <!-- Top-Left Mini Astronixa Ohana Logo Pill -->
-        <div class="absolute top-3 left-3.5 z-20 bg-white/95 rounded-xl px-2 py-1 shadow-md border border-white flex items-center gap-1.5">
-          <img src="assets/logo-astronixa-ohana.jpg" alt="Logo Astronixa Ohana" class="h-5 w-auto object-contain rounded" />
-          <span class="text-[10px] font-extrabold tracking-wide text-[#5B21B6]">ASTRONIXA</span>
+        <!-- Top-Left Official Astronixa Logo Pill -->
+        <div class="absolute top-2.5 left-3.5 z-20 bg-white/95 rounded-xl px-2 py-1 shadow-md border border-white flex items-center gap-1.5">
+          <img src="assets/logo-astronixa.jpg" alt="Logo Astronixa" class="h-6 w-auto object-contain rounded" />
         </div>
 
         <!-- Close Button -->
-        <button type="button" onclick="closeQrModal()" aria-label="Đóng hộp thoại QR" class="absolute top-3 right-3.5 z-20 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-700 shadow-md flex items-center justify-center transition-colors focus-ring">
+        <button type="button" onclick="closeQrModal()" aria-label="Đóng hộp thoại QR" class="absolute top-2.5 right-3.5 z-20 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-700 shadow-md flex items-center justify-center transition-colors focus-ring">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
 
         <!-- 1. Top Symmetrical Two-Tone Sweeping Gradient Wave -->
-        <svg class="relative z-10 w-full h-20 block pointer-events-none" viewBox="0 0 368 80" preserveAspectRatio="none" aria-hidden="true">
+        <svg class="relative z-10 w-full h-16 block pointer-events-none" viewBox="0 0 368 80" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0,0 L368,0 L368,30 C250,52 135,34 0,74 Z" fill="url(#cardTopCyan)" />
           <path d="M0,0 L340,0 C235,38 115,44 0,54 Z" fill="url(#cardTopPurple)" />
           <defs>
@@ -713,71 +733,105 @@
         </svg>
 
         <!-- 2. Centered Top Avatar Overlapping Wave -->
-        <div class="relative z-20 -mt-11 flex justify-center">
+        <div class="relative z-20 -mt-10 flex justify-center">
           <div class="relative">
-            <div class="w-[86px] h-[86px] rounded-full p-1 bg-gradient-to-br from-[#7C3AED] via-[#2563EB] to-[#06B6D4] shadow-xl bg-white">
+            <div class="w-[78px] h-[78px] rounded-full p-1 bg-gradient-to-br from-[#7C3AED] via-[#2563EB] to-[#06B6D4] shadow-xl bg-white">
               <img src="assets/brian-vo.jpg" alt="Brian Võ (Võ Quốc Trí)" class="w-full h-full object-cover object-top rounded-full bg-white ring-2 ring-white" />
             </div>
-            <span class="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-gradient-to-br from-[#7C3AED] to-[#06B6D4] text-white flex items-center justify-center ring-2 ring-white shadow">
-              <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
+            <span class="absolute bottom-0 right-0 w-5 h-5 rounded-full bg-gradient-to-br from-[#7C3AED] to-[#06B6D4] text-white flex items-center justify-center ring-2 ring-white shadow">
+              <i data-lucide="badge-check" class="w-3 h-3"></i>
             </span>
           </div>
         </div>
 
-        <!-- 3. Centered Identity: Name, Title & Company (Vibrant Colors) -->
-        <div class="relative z-10 mx-4 mt-2.5 px-4 py-3 rounded-2xl bg-white/75 backdrop-blur-md border border-white/85 shadow-sm text-center">
-          <h3 id="qr-modal-title" class="text-[19px] font-display font-extrabold leading-tight bg-gradient-to-r from-[#6D28D9] via-[#2563EB] to-[#0891B2] bg-clip-text text-transparent">
+        <!-- 3. Centered Identity: Name, Title, Company & Astronixa Slogan (Airy Frosted Glass) -->
+        <div class="relative z-10 mx-4 mt-2 px-3.5 py-2.5 rounded-2xl bg-white/52 backdrop-blur-[3px] border border-white/70 shadow-sm text-center">
+          <h3 id="qr-modal-title" class="text-[18px] font-display font-extrabold leading-tight bg-gradient-to-r from-[#5B21B6] via-[#1D4ED8] to-[#0E7490] bg-clip-text text-transparent">
             Brian Võ (Võ Quốc Trí)
           </h3>
-          <p class="text-[12px] font-bold text-[#1D4ED8] leading-snug mt-1" data-i18n="role_title">
+          <p class="text-[11.5px] font-bold text-[#1E3A8A] leading-snug mt-0.5" data-i18n="role_title">
             Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam
           </p>
-          <p class="text-[11px] font-bold text-[#7E22CE] mt-1 tracking-wide" data-i18n="card_company_label">
+          <p class="text-[10.5px] font-bold text-[#6B21A8] mt-0.5 tracking-wide" data-i18n="card_company_label">
             Astronixa LLC • Hệ sinh thái Ohana
           </p>
-        </div>
-
-        <!-- 4. Compact 3/5-Scale Card Visit QR Code -->
-        <div class="relative z-10 px-6 py-2.5 flex flex-col items-center">
-          <div class="bg-white/95 rounded-2xl p-2 border border-white shadow-lg">
-            <div id="qrcode-canvas-wrap" class="flex items-center justify-center w-[92px] h-[92px] bg-white rounded-lg p-1"></div>
-          </div>
-          <p class="text-[10.5px] font-bold text-[#3730A3] mt-1.5 px-3 py-0.5 rounded-full bg-white/75 backdrop-blur-sm border border-white/80 shadow-sm" data-i18n="qr_scan_caption">
-            Quét mã QR để mở &amp; lưu danh thiếp điện tử
+          <p class="text-[10px] font-extrabold uppercase tracking-[0.12em] text-[#0F172A] mt-1 inline-flex items-center justify-center gap-1 px-2.5 py-0.5 rounded-full bg-white/75 border border-purple-200/80" data-i18n="card_slogan_badge">
+            ✦ One Universe • One Family
           </p>
         </div>
 
-        <!-- 5. Vibrant Frosted Contact Rows -->
-        <div class="relative z-10 mx-4 mb-1 px-4 py-2.5 rounded-2xl bg-white/80 backdrop-blur-md border border-white/85 shadow-sm space-y-1.5 text-xs">
-          <div class="flex items-center gap-2.5">
+        <!-- 4. Dual QR Showcase: Card Visit QR + Download Ohana App QR -->
+        <div class="relative z-10 px-4 pt-2.5 pb-1.5">
+          <div class="grid grid-cols-2 gap-2.5">
+            <!-- Left QR: Digital Card -->
+            <div class="flex flex-col items-center bg-white/45 backdrop-blur-[3px] rounded-2xl p-2 border border-white/70 shadow-sm">
+              <div class="bg-white rounded-xl p-1.5 shadow">
+                <div id="qrcode-canvas-wrap" class="flex items-center justify-center w-[78px] h-[78px]"></div>
+              </div>
+              <span class="text-[10px] font-extrabold text-[#1E1B4B] mt-1.5 text-center leading-tight" data-i18n="qr_card_label">QR Danh Thiếp</span>
+            </div>
+
+            <!-- Right QR: Download Ohana App -->
+            <div class="flex flex-col items-center bg-white/45 backdrop-blur-[3px] rounded-2xl p-2 border border-white/70 shadow-sm">
+              <div class="bg-white rounded-xl p-1.5 shadow">
+                <div id="qrcode-app-wrap" class="flex items-center justify-center w-[78px] h-[78px]"></div>
+              </div>
+              <span class="text-[10px] font-extrabold text-[#6B21A8] mt-1.5 text-center leading-tight" data-i18n="qr_app_label">QR Tải App Ohana</span>
+            </div>
+          </div>
+
+          <!-- Direct Clickable App Store & Google Play Pills inside Card Visit -->
+          <div class="grid grid-cols-2 gap-2 mt-2">
+            <a href="https://play.google.com/store/apps/details?id=com.ohana.astro&pli=1" target="_blank" rel="noopener noreferrer" class="py-1.5 px-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-900 text-white text-[10.5px] font-bold flex items-center justify-center gap-1.5 shadow transition-colors focus-ring">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#34A853" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.34V3.154c0-.517.226-.993.61-1.34Z"/>
+                <path fill="#4285F4" d="M17.167 8.626L13.793 12l3.374 3.374 3.816-2.192c.912-.524.912-1.84 0-2.364l-3.816-2.192Z"/>
+                <path fill="#FBBC05" d="M3.61 22.186L13.793 12l3.374 3.374-12.14 6.973c-.562.323-1.158.257-1.417-.161Z"/>
+                <path fill="#EA4335" d="M17.167 8.626L5.027 1.653c-.26-.418-.855-.484-1.417.161L13.793 12l3.374-3.374Z"/>
+              </svg>
+              <span>Google Play</span>
+            </a>
+            <a href="https://apps.apple.com/us/app/ohana-astro/id6785692374" target="_blank" rel="noopener noreferrer" class="py-1.5 px-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-900 text-white text-[10.5px] font-bold flex items-center justify-center gap-1.5 shadow transition-colors focus-ring">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43Zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45Z"/>
+              </svg>
+              <span>App Store</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. Vibrant Airy Frosted Contact Rows (Website above Computer Web App, Email instead of FB) -->
+        <div class="relative z-10 mx-4 mb-1 px-3.5 py-2.5 rounded-2xl bg-white/55 backdrop-blur-[3px] border border-white/75 shadow-sm space-y-1.5 text-xs">
+          <a href="tel:0931332671" class="flex items-center gap-2.5 hover:opacity-85 transition-opacity">
             <span class="w-5 h-5 rounded-md bg-purple-100 text-[#7C3AED] flex items-center justify-center shrink-0">
               <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
             </span>
-            <span class="font-extrabold text-[#312E81]">0931 332 671</span>
-            <span class="text-[11px] font-medium text-[#6D28D9]">(Hotline / Zalo)</span>
-          </div>
-          <div class="flex items-center gap-2.5">
-            <span class="w-5 h-5 rounded-md bg-cyan-100 text-[#0891B2] flex items-center justify-center shrink-0">
-              <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
-            </span>
-            <span class="font-bold text-[#0E7490]">apps.astronixa.com</span>
-          </div>
-          <div class="flex items-center gap-2.5">
+            <span class="font-extrabold text-[#1E1B4B]">0931 332 671</span>
+            <span class="text-[11px] font-semibold text-[#6D28D9]">(Hotline / Zalo)</span>
+          </a>
+          <a href="https://astronixa.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 hover:opacity-85 transition-opacity">
             <span class="w-5 h-5 rounded-md bg-blue-100 text-[#2563EB] flex items-center justify-center shrink-0">
               <i data-lucide="globe" class="w-3.5 h-3.5"></i>
             </span>
-            <span class="font-bold text-[#1D4ED8]">www.astronixa.com</span>
-          </div>
-          <div class="flex items-center gap-2.5">
-            <span class="w-5 h-5 rounded-md bg-indigo-100 text-[#4F46E5] flex items-center justify-center shrink-0">
-              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.19 2.24.19v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.77l-.44 2.89h-2.33v6.99C18.34 21.13 22 16.99 22 12Z"/></svg>
+            <span class="font-bold text-[#1E3A8A]">www.astronixa.com</span>
+          </a>
+          <a href="https://apps.astronixa.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 hover:opacity-85 transition-opacity">
+            <span class="w-5 h-5 rounded-md bg-cyan-100 text-[#0891B2] flex items-center justify-center shrink-0">
+              <i data-lucide="monitor" class="w-3.5 h-3.5"></i>
             </span>
-            <span class="font-bold text-[#4338CA]">fb.com/brianohanac</span>
-          </div>
+            <span class="font-bold text-[#0E7490]">apps.astronixa.com</span>
+            <span class="text-[10px] font-semibold text-[#0891B2]">(Web App)</span>
+          </a>
+          <a href="mailto:astronixaglobal@gmail.com" class="flex items-center gap-2.5 hover:opacity-85 transition-opacity">
+            <span class="w-5 h-5 rounded-md bg-pink-100 text-[#DB2777] flex items-center justify-center shrink-0">
+              <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+            </span>
+            <span class="font-bold text-[#831843] truncate">astronixaglobal@gmail.com</span>
+          </a>
         </div>
 
         <!-- 6. Larger Symmetrical Bottom Two-Tone Sweeping Gradient Wave -->
-        <svg class="relative z-10 w-full h-20 block -mt-3 pointer-events-none" viewBox="0 0 368 80" preserveAspectRatio="none" aria-hidden="true">
+        <svg class="relative z-10 w-full h-16 block -mt-2 pointer-events-none" viewBox="0 0 368 80" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0,52 C115,66 240,46 368,6 L368,80 L0,80 Z" fill="url(#cardWaveCyan)" />
           <path d="M0,36 C130,68 255,54 348,22 C280,62 155,80 0,80 Z" fill="url(#cardWavePurple)" />
           <defs>
@@ -821,6 +875,8 @@
     const I18N = {
       vi: {
         btn_qr: "Mã QR",
+        header_slogan: "Một Vũ Trụ • Một Gia Đình",
+        slogan_full: "Một Vũ Trụ, Một Gia Đình • One Universe, One Family",
         verified_badge: "Lãnh đạo chính thức",
         btn_share: "Chia sẻ",
         role_title: "Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam",
@@ -871,8 +927,10 @@
         success_title: "Đã ghi nhận thông tin kết nối!",
         btn_open_zalo_send: "Sao chép & Nhắn Zalo ngay cho Brian Võ",
         btn_send_another: "Gửi thông tin khác",
-        card_company_label: "Công ty Astronixa LLC • Hệ sinh thái Ohana",
-        qr_scan_caption: "Quét mã QR để mở &amp; lưu danh thiếp điện tử",
+        card_company_label: "Astronixa LLC • Hệ sinh thái Ohana",
+        card_slogan_badge: "✦ Một Vũ Trụ • Một Gia Đình",
+        qr_card_label: "QR Danh Thiếp",
+        qr_app_label: "QR Tải App Ohana",
         btn_download_card: "Tải Card Visit",
         btn_copy_link: "Chép Link Thẻ",
         opt_1: "Hợp tác Phát triển Thị trường / Affiliate",
@@ -883,6 +941,8 @@
       },
       en: {
         btn_qr: "QR Code",
+        header_slogan: "One Universe • One Family",
+        slogan_full: "One Universe, One Family • Astronixa Ohana",
         verified_badge: "Official Executive",
         btn_share: "Share",
         role_title: "Market Development Director – Astronixa Vietnam",
@@ -934,7 +994,9 @@
         btn_open_zalo_send: "Copy & Message Brian on Zalo",
         btn_send_another: "Submit another inquiry",
         card_company_label: "Astronixa LLC • Ohana Ecosystem",
-        qr_scan_caption: "Scan QR code to open &amp; save digital card",
+        card_slogan_badge: "✦ One Universe • One Family",
+        qr_card_label: "Card QR Code",
+        qr_app_label: "Get Ohana App",
         btn_download_card: "Download Card Visit",
         btn_copy_link: "Copy Card Link",
         opt_1: "Market Development / Affiliate Partnership",
@@ -1010,11 +1072,11 @@
         'ORG;CHARSET=UTF-8:Astronixa LLC - Ohana Ecosystem',
         'TITLE;CHARSET=UTF-8:Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam',
         'TEL;TYPE=CELL,VOICE,PREF:+84931332671',
-        'URL:https://apps.astronixa.com/',
-        'URL;TYPE=Company:https://astronixa.com',
+        'EMAIL;TYPE=WORK,INTERNET:astronixaglobal@gmail.com',
+        'URL;TYPE=Website:https://astronixa.com',
+        'URL;TYPE=WebApp:https://apps.astronixa.com/',
         'URL;TYPE=Zalo:https://zalo.me/0931332671',
-        'URL;TYPE=Facebook:https://www.facebook.com/profile.php?id=61584529341665',
-        'NOTE;CHARSET=UTF-8:Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam | Hệ sinh thái số Ohana Super App & AI',
+        'NOTE;CHARSET=UTF-8:Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam | One Universe - One Family | Hệ sinh thái số Ohana Super App & AI',
         'END:VCARD'
       ].join('\r\n');
 
@@ -1086,33 +1148,57 @@
       return window.location.href;
     }
 
+    function getAppDownloadQrTarget() {
+      if (window.location.protocol === 'file:') {
+        return 'https://danh-thiep-brian-vo.vercel.app/?download=ohana#tai-app';
+      }
+      return window.location.origin + '/?download=ohana#tai-app';
+    }
+
+    function renderQrBox(container, textValue, altText) {
+      container.innerHTML = '';
+      if (typeof QRCode !== 'undefined') {
+        new QRCode(container, {
+          text: textValue,
+          width: 78,
+          height: 78,
+          colorDark: '#0F172A',
+          colorLight: '#FFFFFF',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      } else {
+        const img = document.createElement('img');
+        img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=78x78&data=' + encodeURIComponent(textValue);
+        img.alt = altText;
+        img.className = 'w-[78px] h-[78px]';
+        container.appendChild(img);
+      }
+    }
+
     function openQrModal() {
       const modal = document.getElementById('qr-modal');
       modal.classList.remove('hidden');
       if (!qrRendered) {
-        const container = document.getElementById('qrcode-canvas-wrap');
-        container.innerHTML = '';
-        const targetUrl = getCardShareTarget();
-        if (typeof QRCode !== 'undefined') {
-          new QRCode(container, {
-            text: targetUrl,
-            width: 84,
-            height: 84,
-            colorDark: '#0F172A',
-            colorLight: '#FFFFFF',
-            correctLevel: QRCode.CorrectLevel.H
-          });
-        } else {
-          const img = document.createElement('img');
-          img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=84x84&data=' + encodeURIComponent(targetUrl);
-          img.alt = 'QR Danh thiếp Brian Võ';
-          img.className = 'w-[84px] h-[84px]';
-          container.appendChild(img);
-        }
+        renderQrBox(document.getElementById('qrcode-canvas-wrap'), getCardShareTarget(), 'QR Danh thiếp Brian Võ');
+        renderQrBox(document.getElementById('qrcode-app-wrap'), getAppDownloadQrTarget(), 'QR Tải App Ohana');
         qrRendered = true;
       }
       lucide.createIcons();
     }
+
+    // Highlight download section when scanned via QR Tải App Ohana (?download=ohana)
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('download') === 'ohana') {
+        const dlBox = document.getElementById('tai-app');
+        if (dlBox) {
+          setTimeout(() => {
+            dlBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            dlBox.classList.add('ring-2', 'ring-purple-500', 'p-3', 'bg-purple-50/50');
+          }, 250);
+        }
+      }
+    });
 
     function closeQrModal() {
       document.getElementById('qr-modal').classList.add('hidden');
@@ -1157,62 +1243,52 @@
           im.src = src;
         });
 
-        // Purple Cosmic Ohana Background + soft luminous veil
-        ctx.fillStyle = '#EDE9FE';
+        // Cosmic Starry Ohana Background (Clear stars & planets, minimal edge tint)
+        ctx.fillStyle = '#E9D5FF';
         ctx.fillRect(0, 0, W, H);
         try {
-          const bg = await loadImg('assets/card-bg-ohana.jpg?v=2');
+          const bg = await loadImg('assets/card-bg-ohana.jpg?v=3');
           ctx.drawImage(bg, 0, 0, W, H);
-          const veil = ctx.createLinearGradient(0, 0, 0, H);
-          veil.addColorStop(0, 'rgba(76, 29, 149, 0.05)');
-          veil.addColorStop(0.5, 'rgba(255, 255, 255, 0.14)');
-          veil.addColorStop(1, 'rgba(76, 29, 149, 0.05)');
-          ctx.fillStyle = veil;
-          ctx.fillRect(0, 0, W, H);
         } catch (_) {}
 
-        // 1. Top Symmetrical Two-Tone Sweeping Gradient Wave (Large)
-        const topCyan = ctx.createLinearGradient(0, 148, W, 0);
+        // 1. Top Symmetrical Two-Tone Sweeping Gradient Wave
+        const topCyan = ctx.createLinearGradient(0, 132, W, 0);
         topCyan.addColorStop(0, '#0EA5E9');
         topCyan.addColorStop(1, '#06B6D4');
         ctx.fillStyle = topCyan;
         ctx.beginPath();
         ctx.moveTo(0, 0);
         ctx.lineTo(W, 0);
-        ctx.lineTo(W, 60);
-        ctx.bezierCurveTo(500, 104, 270, 68, 0, 148);
+        ctx.lineTo(W, 54);
+        ctx.bezierCurveTo(500, 92, 270, 60, 0, 132);
         ctx.closePath();
         ctx.fill();
 
-        const topPurp = ctx.createLinearGradient(0, 0, 680, 108);
+        const topPurp = ctx.createLinearGradient(0, 0, 680, 96);
         topPurp.addColorStop(0, '#6D28D9');
         topPurp.addColorStop(1, '#9333EA');
         ctx.fillStyle = topPurp;
         ctx.beginPath();
         ctx.moveTo(0, 0);
         ctx.lineTo(680, 0);
-        ctx.bezierCurveTo(470, 76, 230, 88, 0, 108);
+        ctx.bezierCurveTo(470, 66, 230, 78, 0, 96);
         ctx.closePath();
         ctx.fill();
 
-        // Top-left Mini Logo Pill
+        // Top-left Official Astronixa Logo Pill
         try {
-          const logo = await loadImg('assets/logo-astronixa-ohana.jpg');
+          const logo = await loadImg('assets/logo-astronixa.jpg');
+          const lh = 48;
+          const lw = (logo.width / logo.height) * lh;
           ctx.fillStyle = 'rgba(255, 255, 255, 0.96)';
           ctx.beginPath();
-          ctx.roundRect(28, 24, 184, 54, 16);
+          ctx.roundRect(28, 22, lw + 22, lh + 12, 16);
           ctx.fill();
-          const lh = 40;
-          const lw = (logo.width / logo.height) * lh;
-          ctx.drawImage(logo, 40, 31, lw, lh);
-          ctx.textAlign = 'left';
-          ctx.fillStyle = '#5B21B6';
-          ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
-          ctx.fillText('ASTRONIXA', 90, 57);
+          ctx.drawImage(logo, 39, 28, lw, lh);
         } catch (_) {}
 
         // 2. Centered Circular Avatar Overlapping Top Wave
-        const cx = W / 2, cy = 166, r = 84;
+        const cx = W / 2, cy = 152, r = 78;
         const ringGrad = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
         ringGrad.addColorStop(0, '#7C3AED');
         ringGrad.addColorStop(0.5, '#2563EB');
@@ -1240,82 +1316,116 @@
           ctx.restore();
         } catch (_) {}
 
-        // 3. Centered Identity Frosted Panel (Vibrant Colors)
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.90)';
+        // 3. Centered Identity Airy Frosted Panel (Name, Role, Company & Astronixa Slogan)
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.56)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.80)';
         ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.roundRect(36, 282, W - 72, 186, 28);
+        ctx.roundRect(36, 254, W - 72, 198, 26);
         ctx.fill();
         ctx.stroke();
 
         ctx.textAlign = 'center';
         const nameGrad = ctx.createLinearGradient(160, 0, W - 160, 0);
-        nameGrad.addColorStop(0, '#6D28D9');
-        nameGrad.addColorStop(0.5, '#2563EB');
-        nameGrad.addColorStop(1, '#0891B2');
+        nameGrad.addColorStop(0, '#5B21B6');
+        nameGrad.addColorStop(0.5, '#1D4ED8');
+        nameGrad.addColorStop(1, '#0E7490');
         ctx.fillStyle = nameGrad;
-        ctx.font = '800 38px "Space Grotesk", "Plus Jakarta Sans", sans-serif';
-        ctx.fillText('Brian Võ (Võ Quốc Trí)', W / 2, 338);
+        ctx.font = '800 36px "Space Grotesk", "Plus Jakarta Sans", sans-serif';
+        ctx.fillText('Brian Võ (Võ Quốc Trí)', W / 2, 304);
 
-        ctx.fillStyle = '#1D4ED8';
-        ctx.font = '700 23px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = '#1E3A8A';
+        ctx.font = '700 21px "Plus Jakarta Sans", sans-serif';
         const roleTxt = currentLang === 'vi'
           ? 'Giám đốc Phát Triển Thị Trường Astronixa tại Việt Nam'
           : 'Market Development Director – Astronixa Vietnam';
-        ctx.fillText(roleTxt, W / 2, 384);
+        ctx.fillText(roleTxt, W / 2, 344);
 
-        ctx.fillStyle = '#7E22CE';
-        ctx.font = '700 21px "Plus Jakarta Sans", sans-serif';
-        ctx.fillText(currentLang === 'vi' ? 'Astronixa LLC • Hệ sinh thái Ohana' : 'Astronixa LLC • Ohana Ecosystem', W / 2, 428);
+        ctx.fillStyle = '#6B21A8';
+        ctx.font = '700 20px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(currentLang === 'vi' ? 'Astronixa LLC • Hệ sinh thái Ohana' : 'Astronixa LLC • Ohana Ecosystem', W / 2, 382);
 
-        // 4. Compact 3/5-Scale QR Code Box
-        const qrSize = 180;
-        const qrX = (W - qrSize) / 2;
-        const qrY = 516;
-        ctx.fillStyle = '#FFFFFF';
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.95)';
-        ctx.lineWidth = 2;
+        // Slogan Pill
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.80)';
         ctx.beginPath();
-        ctx.roundRect(qrX - 18, qrY - 18, qrSize + 36, qrSize + 36, 24);
+        ctx.roundRect(146, 400, W - 292, 36, 18);
         ctx.fill();
-        ctx.stroke();
+        ctx.fillStyle = '#0F172A';
+        ctx.font = '800 17px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(currentLang === 'vi' ? '✦ MỘT VŨ TRỤ • MỘT GIA ĐÌNH' : '✦ ONE UNIVERSE • ONE FAMILY', W / 2, 424);
 
-        const wrap = document.getElementById('qrcode-canvas-wrap');
-        const qrCanvas = wrap.querySelector('canvas');
-        const qrImg = wrap.querySelector('img');
-        if (qrCanvas) {
-          ctx.drawImage(qrCanvas, qrX, qrY, qrSize, qrSize);
-        } else if (qrImg && qrImg.src) {
-          const qLoaded = await loadImg(qrImg.src);
-          ctx.drawImage(qLoaded, qrX, qrY, qrSize, qrSize);
-        }
+        // 4. Dual QR Showcase (Left: Card QR, Right: Ohana App QR)
+        const qrSize = 156;
+        const leftBoxX = 56, rightBoxX = W - 56 - 270;
+        const boxY = 476, boxW = 270, boxH = 244;
+
+        [leftBoxX, rightBoxX].forEach((bx) => {
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.50)';
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.80)';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.roundRect(bx, boxY, boxW, boxH, 24);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = '#FFFFFF';
+          ctx.beginPath();
+          ctx.roundRect(bx + (boxW - qrSize - 24) / 2, boxY + 18, qrSize + 24, qrSize + 24, 18);
+          ctx.fill();
+        });
+
+        const drawQrInto = async (wrapId, xPos, yPos) => {
+          const wrapEl = document.getElementById(wrapId);
+          if (!wrapEl) return;
+          const qc = wrapEl.querySelector('canvas');
+          const qi = wrapEl.querySelector('img');
+          if (qc) {
+            ctx.drawImage(qc, xPos, yPos, qrSize, qrSize);
+          } else if (qi && qi.src) {
+            const ql = await loadImg(qi.src);
+            ctx.drawImage(ql, xPos, yPos, qrSize, qrSize);
+          }
+        };
+
+        await drawQrInto('qrcode-canvas-wrap', leftBoxX + (boxW - qrSize) / 2, boxY + 30);
+        await drawQrInto('qrcode-app-wrap', rightBoxX + (boxW - qrSize) / 2, boxY + 30);
 
         ctx.textAlign = 'center';
-        ctx.fillStyle = '#3730A3';
-        ctx.font = '700 20px "Plus Jakarta Sans", sans-serif';
-        ctx.fillText(currentLang === 'vi' ? 'Quét mã QR để mở & lưu danh thiếp điện tử' : 'Scan QR code to open & save digital card', W / 2, 756);
+        ctx.font = '800 19px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = '#1E1B4B';
+        ctx.fillText(currentLang === 'vi' ? 'QR Danh Thiếp' : 'Card QR Code', leftBoxX + boxW / 2, boxY + 224);
+        ctx.fillStyle = '#6B21A8';
+        ctx.fillText(currentLang === 'vi' ? 'QR Tải App Ohana' : 'Get Ohana App', rightBoxX + boxW / 2, boxY + 224);
 
-        // 5. Vibrant Frosted Contact Panel
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.90)';
+        // App Store & Google Play Badge Line
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+        ctx.beginPath();
+        ctx.roundRect(128, 738, W - 256, 40, 14);
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = '700 18px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText('Google Play  •  App Store  (Ohana - Astro)', W / 2, 764);
+
+        // 5. Vibrant Airy Frosted Contact Panel (Website above Computer Web App, Email instead of FB)
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.80)';
         ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.roundRect(48, 790, W - 96, 224, 28);
+        ctx.roundRect(48, 800, W - 96, 224, 28);
         ctx.fill();
         ctx.stroke();
 
         const contactRows = [
-          { text: '☎  0931 332 671 (Hotline / Zalo)', color: '#312E81' },
-          { text: '🚀  apps.astronixa.com', color: '#0E7490' },
-          { text: '🌐  www.astronixa.com', color: '#1D4ED8' },
-          { text: '📘  fb.com/brianohanac', color: '#4338CA' }
+          { text: '📱  0931 332 671 (Hotline / Zalo)', color: '#1E1B4B' },
+          { text: '🌐  www.astronixa.com', color: '#1E3A8A' },
+          { text: '🖥️  apps.astronixa.com (Web App)', color: '#0E7490' },
+          { text: '✉️  astronixaglobal@gmail.com', color: '#831843' }
         ];
         ctx.textAlign = 'left';
         ctx.font = '700 24px "Plus Jakarta Sans", sans-serif';
         contactRows.forEach((row, idx) => {
           ctx.fillStyle = row.color;
-          ctx.fillText(row.text, 92, 842 + idx * 46);
+          ctx.fillText(row.text, 92, 852 + idx * 46);
         });
 
         // 6. Larger Symmetrical Bottom Two-Tone Sweeping Curves
